@@ -79,9 +79,16 @@ In the browser (dev mode) calls fall through to a Dexie IndexedDB implementation
   </tr>
 </table>
 
-## Quick Start
+## Prerequisites
 
-No environment variables or external services required.
+- Node.js 18+
+- npm 9+
+
+Internet is only needed to install dependencies (`npm install`). Daily app usage is offline.
+
+## Setup
+
+No environment variables or external services are required.
 
 ```bash
 cd frontend/finsightpersonal-main
@@ -89,7 +96,21 @@ npm install
 npm run dev
 ```
 
-App runs at `http://localhost:8080`.
+Open `http://localhost:8080`.
+
+## How To Use
+
+1. Go to **Accounts** and add your account(s) with current balances.
+2. Go to **Transactions** and add or edit income/expense entries.
+3. Go to **Budget** and set category-wise monthly limits.
+4. Open **Dashboard** to review trends, category split, and net worth movement.
+5. Open **Predictions** for trend-based insights (currently under development).
+
+## Offline Behavior
+
+- Browser/dev mode stores data in IndexedDB via Dexie.
+- Android stores data locally in SQLite through the Capacitor plugin.
+- The current app flow does not require backend APIs.
 
 ## Build
 
